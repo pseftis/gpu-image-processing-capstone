@@ -1,0 +1,24 @@
+# Build artifacts
+*.o
+*.obj
+*.exp
+*.lib
+image_processor
+image_processor.exe
+
+# Test images (keep small examples, ignore large ones)
+test_*.ppm
+output_*.ppm
+*.log
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
